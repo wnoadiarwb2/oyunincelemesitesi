@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+	  
+	  
+	  <style>
+  .snowflake {
+    position: fixed;
+    top: -10px;
+    color: white;
+    font-size: 1em;
+    user-select: none;
+    z-index: 9999;
+  }
+</style>
+
+	  
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Oyun İnceleme Sitesi</title>
+
+    <!-- Bootstrap core CSS -->
+    <!-- <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet" type="text/css">
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-lugx-gaming.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+<!--
+
+TemplateMo 589 lugx gaming
+
+https://templatemo.com/tm-589-lugx-gaming
+
+-->
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+ 
+  <!-- ***** Header Area End ***** -->
+	
+<nav class="navbar navbar-expand-lg " style="background-color: darkolivegreen">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">  <img src="assets/images/logo.png" width="150" height="60" alt=""/></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html"><i class="fa-solid fa-house"></i>Anasayfa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="hakkimda.html"><i class="fa-solid fa-address-card"></i>Hakkımda</a>
+        </li>
+		  <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="iletisim.html"><i class="fa-solid fa-mobile"></i>İletişim</a>
+        </li>
+		  <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="galeri.html"><i class="fa-solid fa-camera-retro"></i>Galeri</a>
+        </li>
+		  <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="uyeol.html"><i class="fa-solid fa-user"></i>Üye Ol</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Oyunlar
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="ds.html">Dark Souls</a></li>
+            <li><a class="dropdown-item" href="gta.html">GTA 5</a></li>
+			  <li><a class="dropdown-item" href="zelda.html">Zelda</a></li>
+           
+          </ul>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Arama Yapın" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Ara</button>
+      </form>
+		
+		
+		
+		
+		
+		
+		<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Üye Girişi
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel"> Bilgilerinizi Girin</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="form-group">
+            <label for="exampleInputEmail1">E-posta adresiniz</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" placeholder="E-posta girin">
+            <small id="emailHelp1" class="form-text text-muted">E-posta adresinizi kimseyle paylaşmayın</small> </div>
+          <div class="form-group">
+            <label for="exampleInputPassword1">Şifre</label>
+            <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Şifre Girin">
+          </div>
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Beni Hatırla</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Gönder</button>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+        <button type="button" class="btn btn-primary">Değişiklikleri Kaydet</button>
+      </div>
+    </div>
+  </div>
+</div>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+    </div>
+  </div>
+</nav>
+	
+  <img src="assets/images/Steam Logo.png" width="400" height="250" alt=""/>
+<div class="main-banner">
+  <div class="container">
+	  
+	  
+	  
+	  
+	  
+	  
+   
+  </div>
+</div>
+
+ 
+        
+<div id="icerikzelda">
+	
+	
+	 <center>
+    <h1>The Legend of Zelda</h1>
+
+    <!-- Oyun Görseli -->
+    <img src="imageler/zeldagp.png" alt="Zelda Görseli" width="50" height="600">
+  </center>
+
+  <hr>
+
+  <h2>Oyun Hakkında</h2>
+  <ul>
+    <li>
+      The Legend of Zelda, Nintendo tarafından geliştirilen ve macera türünün
+      en önemli yapımlarından biri olarak kabul edilen bir oyun serisidir.
+      Oyuncu, Link adlı karakteri kontrol ederek Hyrule diyarında keşif yapar
+      ve kötülüğe karşı mücadele eder.
+    </li>
+  </ul>
+
+  <hr>
+
+  <h2>Öne Çıkan Özellikler</h2>
+  <ul>
+    <ul>
+      <ul>
+        <ul>
+          <li>
+            Geniş ve keşfe açık bir oyun dünyası sunar.
+          </li>
+        </ul>
+        <li>
+          Bulmacalar, savaş mekanikleriyle birlikte ilerler.
+        </li>
+        <li>
+          Fantastik atmosfer ve güçlü hikâye anlatımı bulunur.
+        </li>
+        <li>
+          Oyuncunun keşif yapmasını teşvik eden serbest oynanış sunar.
+        </li>
+      </ul>
+    </ul>
+  </ul>
+
+  <hr>
+
+  <h2>Oynanış Temelleri</h2>
+  <ol>
+    <li>
+      Harita keşfedilir ve görevler tamamlanır.
+    </li>
+    <li>
+      Bulmacalar çözülerek yeni alanlar açılır.
+    </li>
+    <li>
+      Silah ve ekipmanlar geliştirilir.
+    </li>
+    <li>
+      Bölüm sonlarında güçlü düşmanlarla mücadele edilir.
+    </li>
+  </ol>
+
+  <hr>
+
+  <h2>Oyun Terimleri</h2>
+  <dl>
+    <dt>Link</dt>
+    <dd>
+      Oyuncunun kontrol ettiği ana karakterdir.
+    </dd>
+
+    <dt>Hyrule</dt>
+    <dd>
+      Oyunun geçtiği fantastik krallıktır.
+    </dd>
+
+    <dt>Dungeon</dt>
+    <dd>
+      Bulmacalar ve düşmanlarla dolu özel bölgelerdir.
+    </dd>
+  </dl>
+	
+</div>
+    
+  
+
+<footer>
+    <div class="container">
+      <div class="col-lg-12">
+        <p>Ymtal 
+			
+			<i class="fa-brands fa-facebook"></i> Facebook
+			<i class="fa-brands fa-instagram"></i>Instagram
+			<i class="fa-brands fa-youtube"></i>YouTube</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <!-- <script src="vendor/bootstrap/js/bootstrap.min.js"></script> -->
+  <script src="js/bootstrap-4.4.1.js"></script>
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/counter.js"></script>
+  <script src="assets/js/custom.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function () {
+
+  setInterval(function () {
+    var snowflake = $('<div class="snowflake">❄</div>');
+    var startLeft = Math.random() * $(window).width();
+    var size = Math.random() * 20 + 10;
+    var duration = Math.random() * 3000 + 3000;
+
+    snowflake.css({
+      left: startLeft,
+      fontSize: size
+    });
+
+    $('body').append(snowflake);
+
+    snowflake.animate({
+      top: $(window).height() + "px",
+      opacity: 0.2
+    }, duration, function () {
+      $(this).remove();
+    });
+
+  }, 300);
+
+});
+</script>
+
+	
+	
+	
+</body>
+</html>

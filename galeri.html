@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	
+	<style>
+  .snowflake {
+    position: fixed;
+    top: -10px;
+    color: white;
+    font-size: 1em;
+    user-select: none;
+    z-index: 9999;
+  }
+</style>
+
+	
+	
+	
+	
+	
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Oyun İnceleme Sitesi</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 4.4.1 CSS -->
+  <link href="css/bootstrap-4.4.1.css" rel="stylesheet" type="text/css">
+
+  <!-- Template CSS -->
+  <link rel="stylesheet" href="assets/css/fontawesome.css">
+  <link rel="stylesheet" href="assets/css/templatemo-lugx-gaming.css">
+  <link rel="stylesheet" href="assets/css/owl.css">
+  <link rel="stylesheet" href="assets/css/animate.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div id="js-preloader" class="js-preloader">
+  <div class="preloader-inner">
+    <span class="dot"></span>
+    <div class="dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg" style="background-color: darkolivegreen">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="assets/images/logo.png" width="150" height="60" alt="">
+    </a>
+
+    <!-- Bootstrap 4 TOGGLER -->
+    <button class="navbar-toggler" type="button"
+            data-toggle="collapse"
+            data-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">
+            <i class="fa-solid fa-house"></i> Anasayfa
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="hakkimda.html">
+            <i class="fa-solid fa-address-card"></i> Hakkımda
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="iletisim.html">
+            <i class="fa-solid fa-mobile"></i> İletişim
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="galeri.html">
+            <i class="fa-solid fa-camera-retro"></i> Galeri
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="uyeol.html">
+            <i class="fa-solid fa-user"></i> Üye Ol
+          </a>
+        </li>
+
+        <!-- DROPDOWN -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#"
+             data-toggle="dropdown">
+            Oyunlar
+          </a>
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="ds.html">Dark Souls</a>
+            <a class="dropdown-item" href="gta.html">GTA 5</a>
+            <a class="dropdown-item" href="zelda.html">Zelda</a>
+          </div>
+        </li>
+      </ul>
+
+      <!-- SEARCH -->
+      <form class="form-inline my-2 my-lg-0">
+        <input class="form-control mr-2" type="search" placeholder="Arama Yapın">
+        <button class="btn btn-outline-success" type="submit">Ara</button>
+      </form>
+
+      <!-- MODAL BUTTON -->
+      <button type="button" class="btn btn-primary ml-2"
+              data-toggle="modal"
+              data-target="#exampleModal">
+        Üye Girişi
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- ===== MODAL ===== -->
+<div class="modal fade" id="exampleModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Bilgilerinizi Girin</h5>
+        <button type="button" class="close" data-dismiss="modal">
+          <span>&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="form-group">
+            <label>E-posta</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="form-group">
+            <label>Şifre</label>
+            <input type="password" class="form-control">
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Beni Hatırla</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary mt-2">Gönder</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONTENT ===== -->
+<div class="text-center mt-4">
+  <img src="assets/images/Steam Logo.png" width="400" height="250" alt="">
+</div>
+
+	
+	
+	<!-- ===== GALERİ ===== -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Galeri</h2>
+
+  <table class="table table-bordered text-center" style="background-color:#f8f9fa;">
+    <tr>
+      <td>
+        <img src="imageler/dark souls logo.png" width="300" height="300" alt="Resim 1">
+      </td>
+      <td>
+        <img src="imageler/gtalogo.png" width="300" height="300" alt="Resim 2">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="imageler/steam logo.png" width="300" height="300" alt="Resim 3">
+      </td>
+      <td>
+        <img src="imageler/zelda logo.png" width="300" height="300" alt="Resim 4">
+      </td>
+    </tr>
+  </table>
+</div>
+<!-- ===== YOUTUBE / HABER / HAVA DURUMU ===== -->
+<div class="container mt-5 mb-5">
+  <div class="row text-center">
+
+    <div class="col-md-4">
+      <h4>YouTube</h4>
+      <iframe width="100%" height="250"
+        src="https://www.youtube.com/embed/NgGj7mUzrlQ?si=O2mep6ebhoCt9uRp"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="col-md-4">
+      <h4>Haberler</h4>
+      <iframe width="100%" height="250"
+        src="https://www.milliyet.com.tr"
+        frameborder="0">
+      </iframe>
+    </div>
+
+    <div class="col-md-4">
+      <h4>Hava Durumu</h4>
+      <iframe width="100%" height="250"
+        src="https://forecast7.com/tr/40d9929d03/Bursa/"
+        frameborder="0">
+      </iframe>
+    </div>
+
+  </div>
+</div>
+
+	
+	
+	
+<div class="main-banner">
+  <div class="container"></div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="col-lg-12 text-center">
+      <p>
+        Ymtal
+        <i class="fa-brands fa-facebook"></i> Facebook
+        <i class="fa-brands fa-instagram"></i> Instagram
+        <i class="fa-brands fa-youtube"></i> YouTube
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== SCRIPTS (DOĞRU SIRA) ===== -->
+<script src="vendor/jquery/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="js/bootstrap-4.4.1.js"></script>
+
+<script src="assets/js/isotope.min.js"></script>
+<script src="assets/js/owl-carousel.js"></script>
+<script src="assets/js/counter.js"></script>
+<script src="assets/js/custom.js"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function () {
+
+  setInterval(function () {
+    var snowflake = $('<div class="snowflake">❄</div>');
+    var startLeft = Math.random() * $(window).width();
+    var size = Math.random() * 20 + 10;
+    var duration = Math.random() * 3000 + 3000;
+
+    snowflake.css({
+      left: startLeft,
+      fontSize: size
+    });
+
+    $('body').append(snowflake);
+
+    snowflake.animate({
+      top: $(window).height() + "px",
+      opacity: 0.2
+    }, duration, function () {
+      $(this).remove();
+    });
+
+  }, 300);
+
+});
+</script>
+
+
+</body>
+</html>
